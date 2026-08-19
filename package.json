@@ -1,0 +1,11 @@
+{
+  "name": "@seneca/provider-project",
+  "version": "0.0.1",
+  "description": "Voxgig SDK Generator Project Template",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT"
+}
